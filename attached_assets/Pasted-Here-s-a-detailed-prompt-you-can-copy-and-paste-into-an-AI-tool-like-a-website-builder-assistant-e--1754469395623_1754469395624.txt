@@ -1,0 +1,85 @@
+Here’s a detailed prompt you can copy and paste into an AI tool like a website builder assistant (e.g., Wix AI, Framer AI, Vercel’s v0, or a prompt-based builder like Dorik, Typedream, or Webstudio):
+
+⸻
+
+Prompt for an AI Website Builder:
+
+Build a stylish, modern event registration website for a themed birthday party called:
+
+🎉 Eva’s SeinfeldFest Birthday Bash
+
+This is a private speakeasy-style party themed around Seinfeld, held at a secret venue called “Apartment 5A.” The design should evoke fun, nostalgia, and a psychedelic sitcom vibe. Think retro-meets-modern, with playful fonts, Seinfeld-style colors (yellows, blues, reds), and fun iconography like pretzels, puffy shirts, microphones, and TV remotes.
+
+Site Features:
+
+1. Hero Section (Top Banner):
+	•	Title: Eva’s SeinfeldFest Birthday Bash
+	•	Date: Saturday, August 10th
+	•	Time: 8 PM – Midnight
+	•	Location: Apartment 5A (Private Venue in SF)
+	•	RSVP CTA Button: Reserve Your Seat (scrolls to RSVP form)
+	•	Include tagline: “A Psychedelic Sitcom Birthday Experience”
+	•	Include small text: “Doors at 7:30 PM – Bring a Plus One – 2 Drink Minimum”
+	•	Banner background should be bright, fun, and Seinfeld-inspired.
+
+2. About the Party (Section with fun description):
+Copy:
+
+🎂 Join us to celebrate Eva’s birthday… Seinfeld style.
+We’re transforming our townhouse into Apartment 5A, a psychedelic sitcom wonderland with snacks, games, and screenings of the funniest, weirdest, and most iconic episodes of Seinfeld.
+
+3. What’s Happening (Program Highlights):
+Display as cards or timeline blocks:
+	•	📺 Clip Show & Quote-a-thon (8:00 PM)
+	•	🎂 Cake Break #1 (8:45 PM)
+	•	🕺 Dance-Off after The Little Kicks (9:45 PM)
+	•	🍰 Cake Break #2 (10:45 PM)
+	•	🧠 Trivia, Shrinkage, Limericks, Soup (Ongoing)
+
+4. Featured Episodes (Icon grid or carousel):
+	•	The Clip Show (Chronicle)
+	•	The Little Kicks
+	•	The Puffy Shirt
+	•	The Contest
+	•	The Betrayal
+	•		•	Secret Final Episode
+
+5. Activities & Games:
+	•	Costume Contest
+	•	Seinfeld Trivia
+	•	Drinking Game (with trigger phrases!)
+	•	Mini Games between episodes
+	•	Dance-Off
+	•	Cake Celebrations (twice!)
+
+6. Snacks & Drinks Menu (Grid or split section):
+Snacks Provided:
+	•	Black & White Cookies
+	•	Babka (Chocolate + Cinnamon)
+	•	Popcorn, Pretzels, Tiny Snickers
+	•	Strawberry Shortcake + Chocolate Truffle Cake
+
+Drinks for Purchase:
+	•	Eva’s Electric Mezcalita
+	•	Colin’s Kickback (Tequila Spritz – drink when someone has a startup idea)
+	•	Purple Paws (Zero-proof berry lime fizz)
+	•	Kramer’s Chaos, Elaine’s Elixir, George’s Ginger Fizz, Jerry’s Stand-Up Sipper
+
+7. RSVP Section:
+	•	Embedded RSVP form (name, email, plus one name, food allergies/preferences optional)
+	•	Note: Limited capacity, please RSVP early
+	•	Display RSVP deadline: Friday, August 9th at noon
+
+8. Footer:
+	•	Text: “This is not a show about nothing. It’s a party about everything.”
+	•	Instagram link for photos after the event
+	•	Optional: contact email
+
+Other Notes:
+	•	Make it mobile-optimized
+	•	Add fun hover effects or easter eggs (e.g., hover over the puffy shirt and it says “But I don’t wanna be a pirate!”)
+	•	Use a “retro TV” or sitcom living room aesthetic as a background element
+
+⸻
+
+Let me know if you’d like me to generate an actual Luma or Partiful page or design a banner image to match!
