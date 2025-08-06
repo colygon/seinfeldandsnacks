@@ -1,0 +1,233 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(51, 100%, 50%);
+  --primary-foreground: hsl(20, 14.3%, 4.1%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 0.5rem;
+
+  /* Seinfeld Color Palette */
+  --seinfeld-yellow: hsl(51, 100%, 50%);
+  --seinfeld-blue: hsl(225, 73%, 57%);
+  --seinfeld-red: hsl(348, 83%, 47%);
+  --psychedelic-orange: hsl(14, 100%, 60%);
+  --psychedelic-purple: hsl(271, 76%, 53%);
+  --retro-green: hsl(120, 61%, 50%);
+  --retro-pink: hsl(328, 100%, 54%);
+  --seinfeld-cream: hsl(60, 100%, 97%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(51, 100%, 50%);
+  --primary-foreground: hsl(20, 14.3%, 4.1%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 0.5rem;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One:wght@400&family=Nunito:wght@300;400;600;700;800&display=swap');
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-nunito antialiased min-h-screen;
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(to bottom right, hsl(51, 100%, 50%), hsl(14, 100%, 60%), hsl(348, 83%, 47%));
+  }
+
+  .font-fredoka {
+    font-family: 'Fredoka One', cursive;
+  }
+
+  .font-nunito {
+    font-family: 'Nunito', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-seinfeld-yellow {
+    color: hsl(51, 100%, 50%);
+  }
+  
+  .text-seinfeld-blue {
+    color: hsl(225, 73%, 57%);
+  }
+  
+  .text-seinfeld-red {
+    color: hsl(348, 83%, 47%);
+  }
+  
+  .text-psychedelic-orange {
+    color: hsl(14, 100%, 60%);
+  }
+  
+  .text-psychedelic-purple {
+    color: hsl(271, 76%, 53%);
+  }
+  
+  .text-retro-green {
+    color: hsl(120, 61%, 50%);
+  }
+  
+  .text-retro-pink {
+    color: hsl(328, 100%, 54%);
+  }
+
+  .bg-seinfeld-yellow {
+    background-color: hsl(51, 100%, 50%);
+  }
+  
+  .bg-seinfeld-blue {
+    background-color: hsl(225, 73%, 57%);
+  }
+  
+  .bg-seinfeld-red {
+    background-color: hsl(348, 83%, 47%);
+  }
+  
+  .bg-psychedelic-orange {
+    background-color: hsl(14, 100%, 60%);
+  }
+  
+  .bg-psychedelic-purple {
+    background-color: hsl(271, 76%, 53%);
+  }
+  
+  .bg-retro-green {
+    background-color: hsl(120, 61%, 50%);
+  }
+  
+  .bg-retro-pink {
+    background-color: hsl(328, 100%, 54%);
+  }
+  
+  .bg-seinfeld-cream {
+    background-color: hsl(60, 100%, 97%);
+  }
+
+  .border-seinfeld-yellow {
+    border-color: hsl(51, 100%, 50%);
+  }
+  
+  .border-seinfeld-blue {
+    border-color: hsl(225, 73%, 57%);
+  }
+  
+  .border-seinfeld-red {
+    border-color: hsl(348, 83%, 47%);
+  }
+
+  .tv-frame {
+    border: 8px solid hsl(210, 22%, 22%);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5), inset 0 0 20px rgba(255,255,255,0.1);
+    background: linear-gradient(135deg, hsl(210, 22%, 22%) 0%, hsl(210, 22%, 29%) 100%);
+    position: relative;
+  }
+  
+  .tv-frame::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 30px;
+    background: radial-gradient(circle, hsl(51, 100%, 50%) 30%, hsl(210, 22%, 22%) 70%);
+    border-radius: 50%;
+    border: 3px solid hsl(210, 22%, 22%);
+  }
+  
+  .retro-button {
+    background: linear-gradient(45deg, hsl(51, 100%, 50%), hsl(14, 100%, 60%));
+    transition: all 0.3s ease;
+    transform: perspective(1000px) rotateX(0deg);
+  }
+  
+  .retro-button:hover {
+    background: linear-gradient(45deg, hsl(14, 100%, 60%), hsl(51, 100%, 50%));
+    transform: perspective(1000px) rotateX(-5deg) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  }
+  
+  .episode-card {
+    transition: all 0.3s ease;
+  }
+  
+  .episode-card:hover {
+    transform: translateY(-5px) rotate(1deg);
+  }
+  
+  .puffy-shirt {
+    position: relative;
+  }
+  
+  .puffy-shirt:hover::after {
+    content: "But I don't wanna be a pirate!";
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: hsl(210, 22%, 22%);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 100;
+  }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-wiggle {
+  animation: wiggle 1s ease-in-out infinite;
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s infinite;
+}
