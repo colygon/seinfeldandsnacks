@@ -25,7 +25,7 @@ export default function HeroSection() {
             🎉 Eva's SeinfeldFest<br/>Birthday Bash
           </h1>
           <p className="font-fredoka text-xl md:text-2xl text-yellow-300 mb-6 font-bold" data-testid="hero-tagline" style={{textShadow: '2px 2px 0px #000, -1px -1px 0px #000, 1px -1px 0px #000, -1px 1px 0px #000'}}>
-            A Psychedelic Sitcom Birthday Experience
+            A Sitcom Birthday Experience
           </p>
           
           <div className="grid md:grid-cols-3 gap-4 mb-8">
